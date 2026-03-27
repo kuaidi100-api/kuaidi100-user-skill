@@ -29,7 +29,7 @@ echo %KUAIDI100_USER_API_KEY%  # Windows CMD
 $env:KUAIDI100_USER_API_KEY    # Windows PowerShell
 ```
 
-未设置时提示用户：需先通过快递100小程序/公众号登录，进入「寄件助手」→「API 密钥」生成密钥，然后设置到环境变量 `KUAIDI100_USER_API_KEY`。
+未设置未设置时提示用户：需先打开微信 → 搜索「快递100」小程序 → 进入「我的」→ 点击「API KEY」→ 点击「申请」获取 API KEY，然后设置到环境变量 `KUAIDI100_USER_API_KEY`。
 
 ---
 

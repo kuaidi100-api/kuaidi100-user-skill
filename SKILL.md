@@ -89,8 +89,8 @@ python3 ~/openclaw/workspace/skills/kuaidi100-user/scripts/api_client.py orders
 
 ## 获取API Key（可选）
 
-1. 打开快递100小程序/公众号
-2. 进入「寄件助手」→「API 密钥」
+1. 打开微信 → 搜索「快递100」小程序
+2. 进入「我的」→ 点击「API KEY」→ 点击「申请」获取 API KEY
 3. 生成密钥后设置环境变量：
    ```bash
    export KUAIDI100_USER_API_KEY='your_key'
